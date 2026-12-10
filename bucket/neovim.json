@@ -1,5 +1,5 @@
 {
-    "version": "0.12.6",
+    "version": "0.13.0",
     "description": "Vim-fork focused on extensibility and usability",
     "homepage": "https://neovim.io/",
     "license": {
@@ -11,8 +11,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.zip",
-            "hash": "4e12b7103b601ffc8f25954b4da100f339faa73dccb69a5b135e897fa3d893ed"
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.zip",
+            "hash": "9d740f043722c2c400d36d8ca3fd2e56b8b4438c2dc52e4070111a91194537b8"
         }
     },
     "extract_dir": "nvim-win64",
